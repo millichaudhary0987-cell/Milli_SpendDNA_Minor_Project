@@ -105,7 +105,7 @@ The final analysis provides:
 
 ### Category Tagger
 
-![Category Tagger](screenshot/feature3.png_feature3.png(1))
+![Category Tagger](screenshot/feature3.png)
 
 ### Spending Overview
 
